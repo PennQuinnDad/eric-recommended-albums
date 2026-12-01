@@ -26,7 +26,7 @@ I'm an album guy. I like starting at track one and letting a record play out the
 .
 ├── dev/                  The site (Vite, plain JavaScript)
 │   ├── index.html
-│   ├── vite.config.js    Build check: every album needs both links
+│   ├── vite.config.js    Build check: every album needs all three links
 │   └── src/
 │       ├── albums.json   The album data the site reads
 │       ├── main.js
@@ -80,5 +80,5 @@ For anything risky, work on a branch and merge into `main` once it looks right.
 ## More documentation
 
 - [How to work on this project](project/docs/how-to-work-on-this.md): VS Code, the preview, adding albums, publishing
-- [Album list](project/docs/albums.md): release years, genres and every Spotify and Apple Music link
+- [Album list](project/docs/albums.md): release years, genres and every Spotify, Apple Music and Discogs link
 - [Deployment notes](project/docs/deployment.md): Amplify setup and status

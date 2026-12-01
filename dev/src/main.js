@@ -44,7 +44,7 @@ const tableBodyEl = document.getElementById('table-body');
 const normalize = (s) =>
   s
     .normalize('NFD')
-    .replace(/[̀-ͯ]/g, '')
+    .replace(/[\u0300-\u036f]/g, '') // drop the accents NFD split off
     .replace(/['’.]/g, '')
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, ' ')
@@ -60,8 +60,7 @@ for (const album of albums) {
 }
 
 // Every word typed must appear somewhere in the album's title, artist, year or genres
-function matchesQuery(album) {
-  const words = normalize(state.query).split(' ').filter(Boolean);
+function matchesQuery(album, words) {
   return words.every((w) => album.searchText.includes(w));
 }
 
@@ -249,9 +248,10 @@ function syncSortHeaders() {
 }
 
 function visibleAlbums() {
+  const words = normalize(state.query).split(' ').filter(Boolean);
   return albums
     .filter((a) => state.genre === 'All' || a.genres.includes(state.genre))
-    .filter(matchesQuery)
+    .filter((a) => matchesQuery(a, words))
     .sort(sorters[state.sort]);
 }
 

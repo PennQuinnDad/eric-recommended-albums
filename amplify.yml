@@ -1,6 +1,6 @@
 # Amplify build settings. The app lives in dev/, so this is set up as a monorepo.
 # In the Amplify console, set env var AMPLIFY_MONOREPO_APP_ROOT=dev.
-# Commands below assume a Node/Vite app (output in dist/) — adjust once dev/ has an app.
+# dev/ is a Vite site; `npm run build` writes it to dev/dist, which is what gets served.
 version: 1
 applications:
   - appRoot: dev
