@@ -742,5 +742,25 @@
       "appleMusic": "https://music.apple.com/us/album/tomorrow-the-green-grass/1443821588",
       "discogs": "https://www.discogs.com/master/25857-The-Jayhawks-Tomorrow-The-Green-Grass"
     }
+  },
+  {
+    "title": "Putting the Days to Bed",
+    "artist": "The Long Winters",
+    "year": 2006,
+    "genres": [
+      "Alternative Rock",
+      "Indie Rock"
+    ],
+    "copies": [],
+    "why": "",
+    "colors": [
+      "#c7d2d3",
+      "#1a2c2b"
+    ],
+    "links": {
+      "spotify": "https://open.spotify.com/album/0lgMkU2vC4zsAegsT0qsVM",
+      "appleMusic": "https://music.apple.com/us/album/putting-the-days-to-bed/719189082",
+      "discogs": "https://www.discogs.com/master/266428-The-Long-Winters-Putting-The-Days-To-Bed"
+    }
   }
 ]

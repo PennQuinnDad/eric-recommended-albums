@@ -42,8 +42,11 @@ The master list of recommended albums. The site reads its copy of this data from
 | 34 | Lifes Rich Pageant | R.E.M. | 1986 † | Alternative Rock, Rock † | | |
 | 35 | Illinois | Sufjan Stevens | 2005 † | Indie Folk, Folk † | | |
 | 36 | Tomorrow the Green Grass | The Jayhawks | 1995 † | Alt-Country, Country Rock † | | |
+| 37 | Putting the Days to Bed | The Long Winters | 2006 | Alternative Rock, Indie Rock † |  |  |
 
 Albums 13–36 were added on 2026-10-15 from Eric's messages, which gave only titles and artists. Their years and genres were filled in from general knowledge. "The new Kevin Morby record" was taken to be Little Wide Open, his most recent album in Apple Music's catalog (released 2026-05-15).
+
+Albums added with /new-album (the numbers after those) had their year checked against Apple Music and Discogs. Their genres are suggestions, marked † until Eric confirms them.
 
 ## Listening links
 
@@ -87,6 +90,7 @@ Every album must have all three links. The Spotify and Apple Music links are the
 | Lifes Rich Pageant | [Spotify](https://open.spotify.com/album/5utjCgJfaqaOqfHGMzD9cB) | [Apple Music](https://music.apple.com/us/album/lifes-rich-pageant/1440850580) | [Discogs](https://www.discogs.com/master/14705-REM-Lifes-Rich-Pageant) |
 | Illinois | [Spotify](https://open.spotify.com/album/1pOl0KEC1iQnA6F0XxV4To) | [Apple Music](https://music.apple.com/us/album/illinois/309742278) (the 22-track listing) | [Discogs](https://www.discogs.com/master/14863-Sufjan-Stevens-Illinois) |
 | Tomorrow the Green Grass | [Spotify](https://open.spotify.com/album/2tNdnAUaaomEEQIsc3Y7TC) | [Apple Music](https://music.apple.com/us/album/tomorrow-the-green-grass/1443821588) | [Discogs](https://www.discogs.com/master/25857-The-Jayhawks-Tomorrow-The-Green-Grass) |
+| Putting the Days to Bed | [Spotify](https://open.spotify.com/album/0lgMkU2vC4zsAegsT0qsVM) | [Apple Music](https://music.apple.com/us/album/putting-the-days-to-bed/719189082) | [Discogs](https://www.discogs.com/master/266428-The-Long-Winters-Putting-The-Days-To-Bed) |
 
 ## Changes from the source
 
