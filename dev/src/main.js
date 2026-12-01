@@ -453,3 +453,11 @@ applyTheme();
 renderChips();
 renderTableHead();
 render();
+
+// Installable app: register the service worker so the installed app (Add to Dock in Safari,
+// Install in Chrome) opens without a connection. Only in the built site, not the dev server.
+if (import.meta.env.PROD && 'serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('/sw.js').catch(() => {});
+  });
+}
