@@ -19,6 +19,7 @@ I'm an album guy. I like starting at track one and letting a record play out the
 - **Copy link:** copies the page address for sharing.
 - **Light and dark mode:** follows your device's setting automatically. A toggle in the header overrides it, and picking the mode your device already uses goes back to following it.
 - **Everywhere:** works on phones, tablets and desktops.
+- **Installable:** add it to your Dock or home screen as an app that works offline. See [Use it as an app](#use-it-as-an-app).
 
 ## Project layout
 
@@ -26,7 +27,8 @@ I'm an album guy. I like starting at track one and letting a record play out the
 .
 ├── dev/                  The site (Vite, plain JavaScript)
 │   ├── index.html
-│   ├── vite.config.js    Build check: every album needs both links
+│   ├── vite.config.js    Build check: every album needs all three links
+│   ├── public/           App manifest, icons and offline service worker
 │   └── src/
 │       ├── albums.json   The album data the site reads
 │       ├── main.js
@@ -58,6 +60,27 @@ Then open http://localhost:5173. To check the production build, which is what Am
 ```bash
 npm --prefix dev run build
 ```
+
+## Use it as an app
+
+The site installs as an app with its own window and Dock icon, and it keeps working with no connection.
+
+**From the live site (easiest):** open https://main.d14l4xii94mt7b.amplifyapp.com/ and
+
+- **Safari on a Mac:** File → Add to Dock.
+- **Chrome or Edge:** the install icon at the right end of the address bar, or ⋮ → Cast, save and share → Install page as app.
+- **iPhone or iPad:** Share → Add to Home Screen.
+
+The installed app picks up new albums on its own: each time it opens online it loads the latest version, and offline it shows the last one it saw.
+
+**Run your own copy on this computer:** this builds the site and serves it at http://localhost:4310, then opens it in your browser. Install it from there the same way (Chrome or Edge works best for localhost). Keep the terminal open while you use it, and press Ctrl+C to stop.
+
+```bash
+npm --prefix dev install   # first time only
+npm --prefix dev run app
+```
+
+Port 4310 is used so it doesn't clash with the dev server on 5173. The local copy shows whatever is in this folder, including albums not yet published.
 
 ## Add an album
 
